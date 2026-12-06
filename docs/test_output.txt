@@ -1,0 +1,49 @@
+test_date_normalisation (test_extraction.ExtractionTests.test_date_normalisation) ... ok
+test_every_fact_traces_to_its_source_line (test_extraction.ExtractionTests.test_every_fact_traces_to_its_source_line)
+NFR-02: 100% of candidate facts resolve to the exact cited line. ... ok
+test_labelled_fields_with_page_and_line (test_extraction.ExtractionTests.test_labelled_fields_with_page_and_line) ... ok
+test_narrative_date_fallback (test_extraction.ExtractionTests.test_narrative_date_fallback) ... ok
+test_unlabelled_text_yields_no_facts (test_extraction.ExtractionTests.test_unlabelled_text_yields_no_facts) ... ok
+test_clean_bundle_has_no_flags (test_flagging.FlaggingTests.test_clean_bundle_has_no_flags) ... ok
+test_conflict (test_flagging.FlaggingTests.test_conflict) ... ok
+test_duplicate_is_info_only (test_flagging.FlaggingTests.test_duplicate_is_info_only) ... ok
+test_missing (test_flagging.FlaggingTests.test_missing) ... ok
+test_multiple_providers_are_not_a_conflict (test_flagging.FlaggingTests.test_multiple_providers_are_not_a_conflict) ... ok
+test_rejected_facts_are_ignored (test_flagging.FlaggingTests.test_rejected_facts_are_ignored) ... ok
+test_pdf_pages_and_lines_are_cited (test_pdf.PdfTests.test_pdf_pages_and_lines_are_cited) ... ok
+test_adding_missing_fact_clears_flag (test_workflow.DiscrepancyTests.test_adding_missing_fact_clears_flag) ... ok
+test_conflict_needs_resolution_note (test_workflow.DiscrepancyTests.test_conflict_needs_resolution_note) ... ok
+test_conflicting_dates_flag_and_state (test_workflow.DiscrepancyTests.test_conflicting_dates_flag_and_state)
+FR-03: conflicting incident dates -> Conflict flag, FLAGGED_REVIEW. ... ok
+test_edit_and_approve_marks_staff_modified_and_logs_prior_value (test_workflow.DiscrepancyTests.test_edit_and_approve_marks_staff_modified_and_logs_prior_value)
+FR-04 and NFR-04 (Test Case 4). ... ok
+test_invalid_date_edit_rejected (test_workflow.DiscrepancyTests.test_invalid_date_edit_rejected) ... ok
+test_missing_info_flags (test_workflow.DiscrepancyTests.test_missing_info_flags) ... ok
+test_rejecting_only_value_recreates_missing_flag (test_workflow.DiscrepancyTests.test_rejecting_only_value_recreates_missing_flag) ... ok
+test_resolving_conflict_rejects_other_value_and_unblocks (test_workflow.DiscrepancyTests.test_resolving_conflict_rejects_other_value_and_unblocks) ... ok
+test_attorney_blocked_until_sign_off (test_workflow.GateAndSecurityTests.test_attorney_blocked_until_sign_off)
+FR-06 / Test Case 3: unapproved matter -> 403. ... ok
+test_audit_log_is_append_only (test_workflow.GateAndSecurityTests.test_audit_log_is_append_only) ... ok
+test_cannot_decide_twice (test_workflow.GateAndSecurityTests.test_cannot_decide_twice) ... ok
+test_denied_attempts_are_audited (test_workflow.GateAndSecurityTests.test_denied_attempts_are_audited) ... ok
+test_flagged_matter_can_be_cleared_and_released (test_workflow.GateAndSecurityTests.test_flagged_matter_can_be_cleared_and_released) ... ok
+test_role_separation (test_workflow.GateAndSecurityTests.test_role_separation) ... ok
+test_sign_off_blocked_while_flagged (test_workflow.GateAndSecurityTests.test_sign_off_blocked_while_flagged) ... ok
+test_sign_off_blocked_with_unreviewed_facts (test_workflow.GateAndSecurityTests.test_sign_off_blocked_with_unreviewed_facts) ... ok
+test_guard_blocks_legal_advice (test_workflow.GuardAndReadabilityTests.test_guard_blocks_legal_advice) ... ok
+test_report_readability_and_no_legal_advice (test_workflow.GuardAndReadabilityTests.test_report_readability_and_no_legal_advice)
+NFR-05 (Flesch >= 50) and NFR-06 on a real generated report. ... ok
+test_consistent_bundle_registers_three_docs_and_is_fast (test_workflow.HappyPathTests.test_consistent_bundle_registers_three_docs_and_is_fast)
+FR-01 and NFR-01. ... ok
+test_full_flow_to_attorney_decision (test_workflow.HappyPathTests.test_full_flow_to_attorney_decision) ... ok
+test_bundle_size_limits (test_workflow.InputFailureTests.test_bundle_size_limits) ... ok
+test_corrupt_pdf_rejected (test_workflow.InputFailureTests.test_corrupt_pdf_rejected) ... invalid pdf header: b'not a'
+EOF marker not found
+ok
+test_unreadable_documents_produce_missing_flags_not_a_crash (test_workflow.InputFailureTests.test_unreadable_documents_produce_missing_flags_not_a_crash) ... ok
+test_unsupported_and_empty_files (test_workflow.InputFailureTests.test_unsupported_and_empty_files) ... ok
+
+----------------------------------------------------------------------
+Ran 36 tests in 0.175s
+
+OK
