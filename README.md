@@ -14,8 +14,8 @@ Intake staff spend up to about 45 minutes reconciling each multi document matter
 This prototype shows the "Document Intelligence" pattern with strict human authority:
 
 - The AI side only extracts candidate facts and flags problems.
-- A paralegal approves, edits, or rejects every fact (Human Gate 1).
-- The attorney only sees reports a paralegal has signed off (Human Gate 2).
+- A paralegal approves, edits, or rejects every fact.
+- The attorney only sees reports a paralegal has signed off.
 - The system never gives legal advice.
 
 ## Architecture summary
