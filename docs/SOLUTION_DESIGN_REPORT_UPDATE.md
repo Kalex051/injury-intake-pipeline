@@ -39,4 +39,4 @@ Every difference is explained in `DESIGN_CHANGES.md`.
 
 Generative AI assisted with drafting code, tests, and documentation. The author reviews
 and runs everything. AI does not make legal decisions, and the product itself gives no legal advice.
-(Edit this section to describe exactly how you used AI, in your own words.)
+
