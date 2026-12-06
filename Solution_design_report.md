@@ -1,4 +1,4 @@
-# Solution Design Report Update: Planned vs Implemented
+# Solution Design Report: Planned vs Implemented
 
 Builds on Assignment 1 (Follow-Up Coordinator) and Assignment 2
 (Matter-Intake Pipeline). The selected capability is the Assignment 2 matter intake pipeline.
