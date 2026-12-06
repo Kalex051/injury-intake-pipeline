@@ -27,10 +27,12 @@ Result when this document was written: **36 tests, all passing** .
 - Unsupported file type, empty file, corrupt PDF: rejected, and no matter is created.
 - Documents with no recognisable facts: matter is created with MISSING flags, no crash.
 - Attorney using the staff workbench, staff using attorney actions: 403.
-- Sign-off with open flags or unreviewed facts: blocked.
+- Sign off with open flags or unreviewed facts: blocked.
 - Second attorney decision on the same matter: blocked.
 
 ## Remaining limitations
 
-See README "Known limitations". The main ones: rule-based extraction, simulated login,
-no encryption at rest or in transit, keyword-based guard, UI not covered by automated tests.
+See README "Known limitations". 
+
+The main limitations: rule based extraction, simulated login,
+no encryption at rest or in transit, keyword based guard, UI not covered by automated tests.
