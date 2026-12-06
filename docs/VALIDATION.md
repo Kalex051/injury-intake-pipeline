@@ -1,7 +1,7 @@
 # Validation Evidence
 
 Run: `python -m unittest discover -s tests -v`
-Result when this document was written: **36 tests, all passing** (PDF test needs `reportlab`).
+Result when this document was written: **36 tests, all passing** .
 
 ## Requirement traceability
 
