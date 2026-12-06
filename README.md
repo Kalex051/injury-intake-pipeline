@@ -1,7 +1,8 @@
 # Injury Intake Pipeline
 
-AI-assisted matter-intake prototype for a personal-injury law office (CEN 4010 final project).
-It turns a bundle of 2 to 4 intake documents into source-cited candidate facts, flags
+AI assisted matter intake prototype for a personal injury law office 
+
+It turns a bundle of 2 to 4 intake documents into source cited candidate facts, flags
 conflicting, missing, and duplicate information, makes a paralegal review and sign off, and
 only then releases a structured report to the attorney.
 
@@ -9,7 +10,7 @@ only then releases a structured report to the attorney.
 
 ## Purpose
 
-Intake staff spend up to about 45 minutes reconciling each multi-document matter by hand.
+Intake staff spend up to about 45 minutes reconciling each multi document matter by hand.
 This prototype shows the "Document Intelligence" pattern with strict human authority:
 
 - The AI side only extracts candidate facts and flags problems.
@@ -21,7 +22,7 @@ This prototype shows the "Document Intelligence" pattern with strict human autho
 
 ```
 Upload (2-4 files) -> Ingestion -> Extraction (page/line citations) -> Flagging
-        -> Staff Review Workbench -> Sign-off -> Attorney Portal -> Decision
+        -> Staff Review Workbench -> Sign off -> Attorney Portal -> Decision
                      (every step writes to an append-only audit log)
 ```
 
@@ -45,7 +46,7 @@ Diagrams: `docs/ARCHITECTURE.md`. More detail: `docs/SOLUTION_DESIGN_REPORT_UPDA
 
 - Python 3.10 or newer
 - Git
-- Windows PowerShell (commands below), or any terminal
+- Windows PowerShell, or any terminal
 
 ## Setup (PowerShell)
 
@@ -65,7 +66,7 @@ Set-ExecutionPolicy -Scope CurrentUser RemoteSigned
 
 ## Run
 
-Command-line demo (no browser needed, nothing is saved):
+Command line demo:
 
 ```powershell
 python demo.py
@@ -77,7 +78,7 @@ Web app:
 streamlit run app.py
 ```
 
-Demonstration path (about 5 minutes) is in `docs/DEMO_SCRIPT.md`.
+Demonstration path is in `docs/DEMO_SCRIPT.md`.
 
 ## Test
 
@@ -98,15 +99,15 @@ is installed (`pip install reportlab`). Results and what each test proves are in
 
 ## Known limitations
 
-- Extraction is rule-based (labelled fields plus one narrative-date rule), not an LLM. It misses
+- Extraction is rule based, not an LLM. It misses
   facts that are not written as `Label: value` lines. Scanned PDFs (images) are not OCR'd.
 - Conflict detection compares text after light normalization. Two different wordings of the
-  same injury are flagged for human review (a false positive by design).
-- The legal-advice guard is a keyword/pattern check, not a classifier.
-- Login is simulated with a sidebar role picker. No OAuth2/JWT, TLS, or AES-256 at rest.
-- SQLite stands in for PostgreSQL and S3. Single-user, not built for concurrent writes.
-- No REST API yet. The service layer is API-shaped (see `docs/DESIGN_CHANGES.md`).
-- The Streamlit UI has been smoke-checked by hand only. The service layer has automated tests.
+  same injury are flagged for human review.
+- The legal advice guard is a keyword/ pattern check, not a classifier.
+- Login is simulated with a sidebar role picker. 
+- SQLite stands in for PostgreSQL and S3. Single user, not built for concurrent writes.
+- No REST API yet. The service layer is API shaped (see `docs/DESIGN_CHANGES.md`).
+- The Streamlit UI has been checked manually only. The service layer has automated tests.
 
 ## Project layout
 
@@ -116,5 +117,5 @@ demo.py               Command-line demonstration
 intake/               Service code (loaders, extraction, flagging, workflow, report, guards, db)
 tests/                Automated tests
 data/samples/         Synthetic sample bundles
-docs/                 Design report update, change log, validation, demo script, presentation
+docs/                 change log, validation 
 ```
