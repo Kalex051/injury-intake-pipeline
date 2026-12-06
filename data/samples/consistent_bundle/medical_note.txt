@@ -1,0 +1,10 @@
+--- PAGE 1 ---
+BRICKELL ORTHOPEDICS - VISIT NOTE (SYNTHETIC)
+Patient Name: Jordan Reyes
+Provider: Dr. Alicia Moreno
+Date of Service: 03/16/2026
+Date of Incident: 03/12/2026
+Diagnosis: Cervical strain
+--- PAGE 2 ---
+Follow-up visit in two weeks.
+Provider: Dr. Alicia Moreno

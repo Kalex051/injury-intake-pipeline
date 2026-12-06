@@ -1,0 +1,5 @@
+--- PAGE 1 ---
+FROM: claims@example-insurer.test (SYNTHETIC)
+Insurance Carrier: Harbor Mutual
+Claim Number: HM-77120
+Client Name: Morgan Ellis
